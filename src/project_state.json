@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "BOUNTIV: a modern, student-focused hybrid freelance marketplace + talent agency platform connecting college students with recruiters, featuring skill-based profiles/portfolios, recruiter dashboards, a Skill Credits trust system, hiring workflow (chat/milestones/escrow concept), and an admin panel with a Gen-Z friendly responsive UI (light/dark).",
+  "architectural_notes": [
+    "Platform supports two operating modes: direct marketplace hiring and BOUNTIV-managed agency delivery.",
+    "Skill Credits act as a trust/quality signal and can gate premium visibility/features.",
+    "Payments/escrow noted as conceptual scope (implementation TBD).",
+    "Landing page should not use a logo image or hero illustration; use a bold, modern text-based “BOUNTIV” wordmark in the UI instead."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-implement-internet-identity-authentication-and-role-based-user-onboarding-so-a-signed-in-user-can-choose-and-later-switch-an-account-type-student-recruiter-or-admin-admin-gated-store-the-user-profile-keyed-by-principal-and-expose-read-apis-for-the-current-user-session",
+      "title": "Implement Internet Identity authentication and role-based user onboarding so a signed-in user can choose (and later switch) an account type: Student, Recruiter, or Admin (admin gated). Store the user profile keyed by principal and expose read APIs for the current user session.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-student-freelancer-profiles-with-skill-categories-tags-bio-college-experience-level-availability-status-portfolio-items-projects-external-links-certificates-skill-level-badges-skill-credits-balance-and-public-ratings-reviews-summary-provide-crud-screens-for-students-to-manage-their-own-profile-and-portfolio",
+      "title": "Create Student Freelancer Profiles with: skill categories/tags, bio, college, experience level, availability status, portfolio items (projects, external links, certificates), skill level badges, Skill Credits balance, and public ratings/reviews summary. Provide CRUD screens for students to manage their own profile and portfolio.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-recruiter-dashboard-to-browse-search-and-filter-student-profiles-by-skills-college-experience-availability-and-rating-credits-signals-allow-viewing-full-portfolios-support-shortlist-favorites-and-a-direct-hire-flow-that-creates-a-project-offer",
+      "title": "Build a Recruiter Dashboard to browse, search, and filter student profiles by skills, college, experience, availability, and rating/credits signals; allow viewing full portfolios; support shortlist/favorites and a direct hire flow that creates a project offer.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-support-the-dual-operating-model-marketplace-mode-direct-hire-between-recruiter-and-student-and-agency-mode-recruiter-submits-a-managed-service-request-to-bountiv-provide-ui-entry-points-and-backend-records-for-both-including-an-admin-managed-assignment-step-for-agency-requests",
+      "title": "Support the dual operating model: Marketplace Mode (direct hire between recruiter and student) and Agency Mode (recruiter submits a managed service request to BOUNTIV). Provide UI entry points and backend records for both, including an admin-managed assignment step for agency requests.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-skill-credits-system-as-a-backend-ledger-with-clear-earning-and-spending-events-students-can-earn-credits-via-project-completion-passing-assessments-mvp-admin-issued-and-high-ratings-mvp-admin-issued-or-derived-on-review-submit-recruiters-can-spend-credits-to-unlock-premium-profile-details-and-or-boost-hiring-priority-for-a-project-mvp-record-the-action-and-display-a-badge-flag",
+      "title": "Implement the Skill Credits system as a backend ledger with clear earning and spending events. Students can earn credits via: project completion, passing assessments (MVP: admin-issued), and high ratings (MVP: admin-issued or derived on review submit). Recruiters can spend credits to unlock premium profile details and/or boost hiring priority for a project (MVP: record the action and display a badge/flag).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-hiring-workflow-projects-with-milestones-and-delivery-tracking-include-project-statuses-milestone-creation-and-completion-and-a-basic-delivery-submission-flow-file-link-based-as-urls-include-secure-payments-escrow-as-conceptual-records-only-no-real-payment-processing",
+      "title": "Implement Hiring & Workflow: projects with milestones and delivery tracking. Include project statuses, milestone creation and completion, and a basic delivery submission flow (file/link-based as URLs). Include “secure payments & escrow” as conceptual records only (no real payment processing).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-in-platform-chat-tied-to-a-project-marketplace-or-agency-using-backend-message-storage-and-frontend-polling-no-websockets-include-message-list-send-message-and-basic-moderation-for-admins-view-only-for-mvp",
+      "title": "Add in-platform chat tied to a project (Marketplace or Agency) using backend message storage and frontend polling (no WebSockets). Include message list, send message, and basic moderation for admins (view only for MVP).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-admin-panel-to-approve-student-profiles-verify-skills-badges-manage-agency-requests-projects-including-assignment-and-monitor-credits-conceptual-payments-and-disputes-include-an-admin-only-disputes-list-with-basic-status-updates-and-notes",
+      "title": "Create an Admin Panel to: approve student profiles, verify skills/badges, manage agency requests/projects (including assignment), and monitor credits, conceptual payments, and disputes. Include an admin-only disputes list with basic status updates and notes.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-frontend-ui-ux-deliver-a-clean-modern-gen-z-friendly-dashboard-focused-mobile-responsive-interface-with-light-dark-mode-apply-a-coherent-visual-theme-colors-typography-spacing-components-consistently-across-landing-dashboards-profile-pages-and-admin-screens",
+      "title": "Frontend UI/UX: deliver a clean, modern, Gen-Z-friendly, dashboard-focused, mobile-responsive interface with light & dark mode. Apply a coherent visual theme (colors, typography, spacing, components) consistently across landing, dashboards, profile pages, and admin screens.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-provide-core-navigation-and-information-architecture-public-landing-page-explaining-marketplace-vs-agency-separate-student-and-recruiter-dashboards-after-login-and-an-admin-entry-point-only-visible-to-admins-ensure-all-user-facing-text-is-in-english-and-matches-the-empowering-youth-focused-professional-yet-energetic-tone",
+      "title": "Provide core navigation and information architecture: public landing page explaining Marketplace vs Agency, separate Student and Recruiter dashboards after login, and an Admin entry point only visible to admins. Ensure all user-facing text is in English and matches the empowering, youth-focused, professional-yet-energetic tone.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-branded-static-image-assets-for-bountiv-logo-simple-hero-illustration-and-render-them-in-the-ui-from-the-frontend-static-assets-directory-no-backend-image-serving",
+      "title": "Generate and include branded static image assets for BOUNTIV (logo + simple hero illustration) and render them in the UI from the frontend static assets directory (no backend image serving).",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-public-landing-page-header-branding-to-remove-the-logo-image-and-display-bountiv-as-a-modern-bold-text-wordmark-instead",
+      "title": "Update the public landing page header branding to remove the logo image and display “BOUNTIV” as a modern, bold text wordmark instead.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-hero-illustration-image-section-from-the-public-landing-page-so-the-page-no-longer-renders-the-landing-hero-illustration-image",
+      "title": "Remove the hero/illustration image section from the public landing page so the page no longer renders the landing hero illustration image.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-in-app-top-navigation-brand-mark-used-in-the-authenticated-appshell-header-so-it-no-longer-renders-the-logo-image-and-instead-displays-bountiv-as-the-same-modern-bold-text-wordmark-used-on-the-landing-page",
+      "title": "Replace the in-app top navigation brand mark (used in the authenticated AppShell header) so it no longer renders the logo image and instead displays “BOUNTIV” as the same modern bold text wordmark used on the landing page.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Student freelancer profiles (skills, portfolio, badges, availability, Skill Credits balance, ratings/reviews)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Recruiter dashboard to browse/filter/search students and view portfolios; direct hire and request managed services",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Dual model support: Marketplace mode (direct hire) + Agency mode (BOUNTIV-managed projects with vetted assignment and delivery oversight)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Skill Credits system: earning via projects/assessments/ratings; recruiter usage to unlock premium profiles and boost hiring priority",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Hiring & workflow features: shortlist/instant hire, in-platform chat, milestones & delivery tracking, secure payments/escrow (conceptual)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Admin panel: approve student profiles, verify skills, manage agency projects, monitor credits/payments/disputes",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "UI/UX requirements: clean modern Gen-Z friendly design, dashboard-centric, mobile responsive, light & dark mode",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Update landing page branding: remove hero image/illustration and remove logo asset; display “BOUNTIV” as modern bold UI text wordmark instead",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "BOUNTIV",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-10T02:02:26.175Z",
+  "summary": "Diff updates the brand mark component to render a bold “BOUNTIV” text wordmark (no image) and updates the public Landing page header to use the same text styling; the Landing page hero illustration image appears to be removed per the Landing.tsx changes/summary, though full file content is truncated.",
+  "missing_requirements": [],
+  "hallucinated_features": [],
+  "confidence": 0.63,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/branding/BrandMark.tsx",
+    "frontend/src/pages/public/Landing.tsx",
+    "project_state.json"
+  ]
+}

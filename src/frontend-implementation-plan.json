@@ -1,0 +1,64 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Replace image-based branding with BOUNTIV text wordmark and remove landing hero illustration",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "summary": "Update the public landing page header branding to use a bold “BOUNTIV” text wordmark instead of the logo image.",
+      "acceptanceCriteria": [
+        "On / (Landing page), the header no longer renders an <img> pointing to /assets/generated/bountiv-logo.dim_512x256.png.",
+        "The header displays the text “BOUNTIV” in a bold, modern UI-appropriate style (e.g., strong font weight, clear tracking/letterspacing, consistent with light/dark theme).",
+        "The header layout remains aligned and responsive across mobile and desktop (no overlap with Theme toggle and Login button)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/branding/BrandMark.tsx",
+          "operation": "modify",
+          "description": "Replace the current image logo rendering (currently references /assets/generated/bountiv-logo.dim_512x256.png) with a text-based “BOUNTIV” wordmark using Tailwind classes for bold modern styling (font weight + tracking) that works in light/dark theme. Consider adding optional props (e.g., size/className) to reuse the same styling across landing + AppShell without duplicating markup."
+        },
+        {
+          "path": "frontend/src/pages/public/Landing.tsx",
+          "operation": "modify",
+          "description": "Update the landing page header branding area to stop rendering the <img> logo (currently /assets/generated/bountiv-logo.dim_512x256.png) and instead render the shared BrandMark text wordmark (or equivalent text markup) while preserving responsive header alignment with ThemeToggle and LoginButton."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Remove the hero/illustration image section from the public landing page while keeping spacing visually balanced.",
+      "acceptanceCriteria": [
+        "On / (Landing page), the hero illustration block no longer renders an <img> pointing to /assets/generated/bountiv-hero-illustration.dim_1600x900.png.",
+        "The landing page content flow remains visually balanced after removal (spacing between the hero copy/buttons and the next section is appropriate on mobile and desktop)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/public/Landing.tsx",
+          "operation": "modify",
+          "description": "Remove the hero illustration block that renders the image at /assets/generated/bountiv-hero-illustration.dim_1600x900.png, and adjust surrounding Tailwind spacing/margins so the transition from hero copy/buttons to the next section remains balanced on mobile and desktop."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Replace the authenticated AppShell header brand mark image with the same bold “BOUNTIV” text wordmark used on the landing page.",
+      "acceptanceCriteria": [
+        "In authenticated pages using AppShell, the header no longer shows an image-based logo from /assets/generated/bountiv-logo.dim_512x256.png.",
+        "The AppShell header shows “BOUNTIV” as bold text, visually consistent with the landing page wordmark styling.",
+        "The brand mark remains clickable/non-clickable as currently implemented (no new navigation behavior introduced unintentionally)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/branding/BrandMark.tsx",
+          "operation": "modify",
+          "description": "Ensure BrandMark renders the “BOUNTIV” text wordmark (no <img> usage of /assets/generated/bountiv-logo.dim_512x256.png) and that its default behavior matches the existing interaction model (no new links/click handlers added unless it already had them)."
+        },
+        {
+          "path": "frontend/src/components/layout/AppShell.tsx",
+          "operation": "modify",
+          "description": "Verify AppShell continues to use BrandMark for header branding and that the updated text-based wordmark remains aligned and responsive alongside the mobile menu button, ThemeToggle, and LoginButton, without introducing any new navigation behavior."
+        }
+      ]
+    }
+  ]
+}

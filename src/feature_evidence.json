@@ -1,0 +1,66 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-public-landing-page-header-branding-to-remove-the-logo-image-and-display-bountiv-as-a-modern-bold-text-wordmark-instead",
+      "featureTitle": "Update the public landing page header branding to remove the logo image and display “BOUNTIV” as a modern, bold text wordmark instead.",
+      "files": [
+        "frontend/src/components/branding/BrandMark.tsx",
+        "frontend/src/pages/public/Landing.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "user-approval@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-remove-the-hero-illustration-image-section-from-the-public-landing-page-so-the-page-no-longer-renders-the-landing-hero-illustration-image",
+      "featureTitle": "Remove the hero/illustration image section from the public landing page so the page no longer renders the landing hero illustration image.",
+      "files": [
+        "frontend/src/pages/public/Landing.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "user-approval@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-replace-the-in-app-top-navigation-brand-mark-used-in-the-authenticated-appshell-header-so-it-no-longer-renders-the-logo-image-and-instead-displays-bountiv-as-the-same-modern-bold-text-wordmark-used-on-the-landing-page",
+      "featureTitle": "Replace the in-app top navigation brand mark (used in the authenticated AppShell header) so it no longer renders the logo image and instead displays “BOUNTIV” as the same modern bold text wordmark used on the landing page.",
+      "files": [
+        "frontend/src/components/branding/BrandMark.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "user-approval@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

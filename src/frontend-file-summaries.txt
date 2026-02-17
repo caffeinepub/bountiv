@@ -1,0 +1,15 @@
+{
+  "frontend/src/lib/localProjectsState.ts": "Local storage utilities for managing project records with milestones, statuses, and CRUD operations for MVP scaffolding.",
+  "frontend/src/lib/localAgencyState.ts": "Local storage utilities for managing agency service requests with status tracking and student assignment for MVP scaffolding.",
+  "frontend/src/lib/localRecruiterState.ts": "Local storage utilities for managing recruiter shortlists of student profiles per recruiter principal ID.",
+  "frontend/src/lib/localCreditsLedger.ts": "Local storage utilities for managing skill credits transactions and balances with append-only ledger pattern for MVP scaffolding.",
+  "frontend/src/lib/localChatStore.ts": "Local storage utilities for managing project chat messages with sender, content, and timestamp for MVP scaffolding.",
+  "frontend/src/lib/localDisputesState.ts": "Local storage utilities for managing project disputes with status tracking and internal notes for MVP scaffolding.",
+  "frontend/src/pages/admin/Disputes.tsx": "Admin page for viewing and managing project disputes with status updates and note-taking functionality using local storage.",
+  "frontend/src/pages/projects/ProjectDetail.tsx": "Project detail page showing project information, status, and embedded chat component with back navigation using browser history.",
+  "frontend/src/pages/public/StudentProfilePublic.tsx": "Public student profile page displaying bio, skills, portfolio items with edit access for profile owners using browser history for back navigation.",
+  "frontend/src/index.css": "Global styles with OKLCH-based color system for BOUNTIV theme featuring purple/blue accent colors in light and dark modes with accessible contrast.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended theme including custom fonts (Inter, Lexend), OKLCH color tokens, and design system utilities for BOUNTIV platform.",
+  "frontend/src/components/branding/BrandMark.tsx": "Renders the BOUNTIV brand as bold text with gradient styling instead of an image logo, suitable for modern UI with light/dark theme support.",
+  "frontend/src/pages/public/Landing.tsx": "Public landing page with hero section, feature cards, and call-to-action buttons; removed logo image and hero illustration, replaced with text-based BOUNTIV branding."
+}

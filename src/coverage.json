@@ -1,0 +1,64 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-10T02:02:26.178Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-12",
+        "summary": "Update the public landing page header branding to remove the logo image and display “BOUNTIV” as a modern, bold text wordmark instead.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/branding/BrandMark.tsx",
+          "frontend/src/pages/public/Landing.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/branding/BrandMark.tsx",
+          "frontend/src/pages/public/Landing.tsx"
+        ]
+      },
+      {
+        "id": "REQ-13",
+        "summary": "Remove the hero/illustration image section from the public landing page so the page no longer renders the landing hero illustration image.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/public/Landing.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/public/Landing.tsx"
+        ]
+      },
+      {
+        "id": "REQ-14",
+        "summary": "Replace the in-app top navigation brand mark (used in the authenticated AppShell header) so it no longer renders the logo image and instead displays “BOUNTIV” as the same modern bold text wordmark used on the landing page.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/branding/BrandMark.tsx",
+          "frontend/src/components/layout/AppShell.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/branding/BrandMark.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/branding/BrandMark.tsx",
+    "frontend/src/pages/public/Landing.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

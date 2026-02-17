@@ -1,0 +1,85 @@
+{
+  "kind": "build_request",
+  "title": "Remove landing hero image and replace logo with bold BOUNTIV text wordmark",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "text": "Update the public landing page header branding to remove the logo image and display “BOUNTIV” as a modern, bold text wordmark instead.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "remove the image in the landing page and remove  the logo and give bountiv as bold text suitable for ui modern"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On / (Landing page), the header no longer renders an <img> pointing to /assets/generated/bountiv-logo.dim_512x256.png.",
+        "The header displays the text “BOUNTIV” in a bold, modern UI-appropriate style (e.g., strong font weight, clear tracking/letterspacing, consistent with light/dark theme).",
+        "The header layout remains aligned and responsive across mobile and desktop (no overlap with Theme toggle and Login button)."
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Remove the hero/illustration image section from the public landing page so the page no longer renders the landing hero illustration image.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "remove the image in the landing page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On / (Landing page), the hero illustration block no longer renders an <img> pointing to /assets/generated/bountiv-hero-illustration.dim_1600x900.png.",
+        "The landing page content flow remains visually balanced after removal (spacing between the hero copy/buttons and the next section is appropriate on mobile and desktop)."
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Replace the in-app top navigation brand mark (used in the authenticated AppShell header) so it no longer renders the logo image and instead displays “BOUNTIV” as the same modern bold text wordmark used on the landing page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "remove  the logo and give bountiv as bold text suitable for ui modern"
+        ]
+      },
+      "acceptanceCriteria": [
+        "In authenticated pages using AppShell, the header no longer shows an image-based logo from /assets/generated/bountiv-logo.dim_512x256.png.",
+        "The AppShell header shows “BOUNTIV” as bold text, visually consistent with the landing page wordmark styling.",
+        "The brand mark remains clickable/non-clickable as currently implemented (no new navigation behavior introduced unintentionally)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend paths listed as immutable must not be modified (e.g., frontend/src/hooks/useInternetIdentity.ts(x), frontend/src/hooks/useActor.ts, frontend/src/main.tsx, and frontend/src/components/ui).",
+    "Keep changes within the existing React + TypeScript + Tailwind + shadcn stack."
+  ],
+  "nonGoals": [
+    "Do not implement new marketing sections or change landing page copy beyond the requested branding/image removals.",
+    "Do not delete or regenerate existing image assets; simply stop rendering them in the UI.",
+    "No backend/canister changes."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "Prefer text-based brand wordmark (“BOUNTIV”) instead of image logo on landing and app shell; remove landing hero illustration image."
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
